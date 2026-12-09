@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Paparazzi Fashion Wholesale Catalog",
-  "numberOfItems": 74,
+  "numberOfItems": 65,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -570,39 +570,6 @@
       "position": 19,
       "item": {
         "@type": "Product",
-        "name": "Set 0151",
-        "sku": "SET-0151-V2",
-        "category": "Women’s clothing set",
-        "brand": {
-          "@type": "Brand",
-          "name": "Paparazzi Fashion"
-        },
-        "image": [
-          "https://paparazzifashion.shop/assets/img/products/set-0151-v2-p1.jpg",
-          "https://paparazzifashion.shop/assets/img/products/set-0151-v2-p2.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-0151-v2-p3.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-0151-v2-p4.jpg",
-          "https://paparazzifashion.shop/assets/img/products/set-0151-v2-p5.jpg",
-          "https://paparazzifashion.shop/assets/img/products/set-0151-v2-p6.jpg",
-          "https://paparazzifashion.shop/assets/img/products/set-0151-v2-p7.jpg",
-          "https://paparazzifashion.shop/assets/img/products/set-0151-v2-p8.jpg"
-        ],
-        "url": "https://paparazzifashion.shop/product/set-0151-v2.html",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
-          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20Set%200151%20-%20wholesale%20order"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 20,
-      "item": {
-        "@type": "Product",
         "name": "Set 0205",
         "sku": "SET-0205-V1",
         "category": "Women’s clothing set",
@@ -633,7 +600,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 21,
+      "position": 20,
       "item": {
         "@type": "Product",
         "name": "Set 0215",
@@ -666,7 +633,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 22,
+      "position": 21,
       "item": {
         "@type": "Product",
         "name": "Set 0216",
@@ -699,33 +666,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 23,
-      "item": {
-        "@type": "Product",
-        "name": "Set 0217",
-        "sku": "SET-0217-V1",
-        "category": "Women’s clothing set",
-        "brand": {
-          "@type": "Brand",
-          "name": "Paparazzi Fashion"
-        },
-        "image": [
-          "https://paparazzifashion.shop/assets/img/products/set-0217-v1-p1.png"
-        ],
-        "url": "https://paparazzifashion.shop/product/set-0217-v1.html",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
-          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20Set%200217%20-%20wholesale%20order"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 24,
+      "position": 22,
       "item": {
         "@type": "Product",
         "name": "Set 0218",
@@ -752,7 +693,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 25,
+      "position": 23,
       "item": {
         "@type": "Product",
         "name": "Set 0219",
@@ -783,7 +724,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 26,
+      "position": 24,
       "item": {
         "@type": "Product",
         "name": "Set 0220",
@@ -816,7 +757,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 27,
+      "position": 25,
       "item": {
         "@type": "Product",
         "name": "Set 0221",
@@ -849,7 +790,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 28,
+      "position": 26,
       "item": {
         "@type": "Product",
         "name": "Set 0222",
@@ -882,7 +823,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 29,
+      "position": 27,
       "item": {
         "@type": "Product",
         "name": "Set 0223",
@@ -911,40 +852,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 30,
-      "item": {
-        "@type": "Product",
-        "name": "Set 0228",
-        "sku": "SET-0228-V1",
-        "category": "Women’s clothing set",
-        "brand": {
-          "@type": "Brand",
-          "name": "Paparazzi Fashion"
-        },
-        "image": [
-          "https://paparazzifashion.shop/assets/img/products/set-0228-v1-p1.png",
-          "https://paparazzifashion.shop/assets/img/products/set-0228-v1-p2.jpg",
-          "https://paparazzifashion.shop/assets/img/products/set-0228-v1-p3.png",
-          "https://paparazzifashion.shop/assets/img/products/set-0228-v1-p4.png",
-          "https://paparazzifashion.shop/assets/img/products/set-0228-v1-p5.png",
-          "https://paparazzifashion.shop/assets/img/products/set-0228-v1-p6.jpg",
-          "https://paparazzifashion.shop/assets/img/products/set-0228-v1-p7.png",
-          "https://paparazzifashion.shop/assets/img/products/set-0228-v1-p8.png"
-        ],
-        "url": "https://paparazzifashion.shop/product/set-0228-v1.html",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
-          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20Set%200228%20-%20wholesale%20order"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 31,
+      "position": 28,
       "item": {
         "@type": "Product",
         "name": "Set 0232",
@@ -977,7 +885,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 32,
+      "position": 29,
       "item": {
         "@type": "Product",
         "name": "Set 0233",
@@ -1010,7 +918,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 33,
+      "position": 30,
       "item": {
         "@type": "Product",
         "name": "Set 0234",
@@ -1043,7 +951,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 34,
+      "position": 31,
       "item": {
         "@type": "Product",
         "name": "Set 0235",
@@ -1069,7 +977,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 35,
+      "position": 32,
       "item": {
         "@type": "Product",
         "name": "Set 0236",
@@ -1102,7 +1010,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 36,
+      "position": 33,
       "item": {
         "@type": "Product",
         "name": "Set 0237",
@@ -1135,7 +1043,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 37,
+      "position": 34,
       "item": {
         "@type": "Product",
         "name": "Set 0238",
@@ -1166,162 +1074,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 38,
-      "item": {
-        "@type": "Product",
-        "name": "Set 3029 BOZENA",
-        "sku": "SET-3029-V1",
-        "category": "Women’s clothing set",
-        "brand": {
-          "@type": "Brand",
-          "name": "Paparazzi Fashion"
-        },
-        "image": [
-          "https://paparazzifashion.shop/assets/img/products/set-3029-v1-p1.jpg",
-          "https://paparazzifashion.shop/assets/img/products/set-3029-v1-p2.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3029-v1-p3.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3029-v1-p4.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3029-v1-p5.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3029-v1-p6.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3029-v1-p7.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3029-v1-p8.jpg"
-        ],
-        "url": "https://paparazzifashion.shop/product/set-3029-v1.html",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
-          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20Set%203029%20BOZENA%20-%20wholesale%20order"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 39,
-      "item": {
-        "@type": "Product",
-        "name": "Set 3251 BOZENA",
-        "sku": "SET-3251-V1",
-        "category": "Women’s clothing set",
-        "brand": {
-          "@type": "Brand",
-          "name": "Paparazzi Fashion"
-        },
-        "image": [
-          "https://paparazzifashion.shop/assets/img/products/set-3251-v1-p1.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3251-v1-p2.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3251-v1-p3.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3251-v1-p4.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3251-v1-p5.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3251-v1-p6.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3251-v1-p7.jpg"
-        ],
-        "url": "https://paparazzifashion.shop/product/set-3251-v1.html",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
-          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20Set%203251%20BOZENA%20-%20wholesale%20order"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 40,
-      "item": {
-        "@type": "Product",
-        "name": "Set 3269 BOZENA",
-        "sku": "SET-3269-V1",
-        "category": "Women’s clothing set",
-        "brand": {
-          "@type": "Brand",
-          "name": "Paparazzi Fashion"
-        },
-        "image": [
-          "https://paparazzifashion.shop/assets/img/products/set-3269-v1-p1.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3269-v1-p2.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3269-v1-p3.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3269-v1-p4.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3269-v1-p5.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3269-v1-p6.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3269-v1-p7.jpg",
-          "https://paparazzifashion.shop/assets/img/products/set-3269-v1-p8.jpg"
-        ],
-        "url": "https://paparazzifashion.shop/product/set-3269-v1.html",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
-          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20Set%203269%20BOZENA%20-%20wholesale%20order"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 41,
-      "item": {
-        "@type": "Product",
-        "name": "Set 3300 BOZENA",
-        "sku": "SET-3300-V1",
-        "category": "Women’s clothing set",
-        "brand": {
-          "@type": "Brand",
-          "name": "Paparazzi Fashion"
-        },
-        "image": [
-          "https://paparazzifashion.shop/assets/img/products/set-3300-v1-p1.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3300-v1-p2.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3300-v1-p3.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3300-v1-p4.webp",
-          "https://paparazzifashion.shop/assets/img/products/set-3300-v1-p5.jpg"
-        ],
-        "url": "https://paparazzifashion.shop/product/set-3300-v1.html",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
-          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20Set%203300%20BOZENA%20-%20wholesale%20order"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 42,
-      "item": {
-        "@type": "Product",
-        "name": "Set 5000 SK Exclusive",
-        "sku": "SET-5000-V1",
-        "category": "Women’s clothing set",
-        "brand": {
-          "@type": "Brand",
-          "name": "Paparazzi Fashion"
-        },
-        "image": [
-          "https://paparazzifashion.shop/assets/img/products/set-5000-v1-p1.jpg",
-          "https://paparazzifashion.shop/assets/img/products/set-5000-v1-p2.jpg"
-        ],
-        "url": "https://paparazzifashion.shop/product/set-5000-v1.html",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
-          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20Set%205000%20SK%20Exclusive%20-%20wholesale%20order"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 43,
+      "position": 35,
       "item": {
         "@type": "Product",
         "name": "Set 7003",
@@ -1354,7 +1107,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 44,
+      "position": 36,
       "item": {
         "@type": "Product",
         "name": "Set 7005",
@@ -1387,7 +1140,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 45,
+      "position": 37,
       "item": {
         "@type": "Product",
         "name": "Set 7006",
@@ -1420,7 +1173,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 46,
+      "position": 38,
       "item": {
         "@type": "Product",
         "name": "Set 7007",
@@ -1453,7 +1206,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 47,
+      "position": 39,
       "item": {
         "@type": "Product",
         "name": "Set 7008",
@@ -1486,7 +1239,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 48,
+      "position": 40,
       "item": {
         "@type": "Product",
         "name": "Set 7009",
@@ -1519,7 +1272,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 49,
+      "position": 41,
       "item": {
         "@type": "Product",
         "name": "Set 7010",
@@ -1552,7 +1305,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 50,
+      "position": 42,
       "item": {
         "@type": "Product",
         "name": "Set 7011",
@@ -1580,7 +1333,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 51,
+      "position": 43,
       "item": {
         "@type": "Product",
         "name": "Set 7013",
@@ -1613,7 +1366,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 52,
+      "position": 44,
       "item": {
         "@type": "Product",
         "name": "Set 7015",
@@ -1646,7 +1399,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 53,
+      "position": 45,
       "item": {
         "@type": "Product",
         "name": "Set 7016",
@@ -1679,7 +1432,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 54,
+      "position": 46,
       "item": {
         "@type": "Product",
         "name": "Set 7019",
@@ -1712,7 +1465,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 55,
+      "position": 47,
       "item": {
         "@type": "Product",
         "name": "Set 7020",
@@ -1745,7 +1498,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 56,
+      "position": 48,
       "item": {
         "@type": "Product",
         "name": "Set 7021",
@@ -1773,7 +1526,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 57,
+      "position": 49,
       "item": {
         "@type": "Product",
         "name": "Set 7022",
@@ -1806,7 +1559,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 58,
+      "position": 50,
       "item": {
         "@type": "Product",
         "name": "Set 7023",
@@ -1839,7 +1592,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 59,
+      "position": 51,
       "item": {
         "@type": "Product",
         "name": "Set 7025",
@@ -1872,7 +1625,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 60,
+      "position": 52,
       "item": {
         "@type": "Product",
         "name": "Set 7028",
@@ -1905,7 +1658,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 61,
+      "position": 53,
       "item": {
         "@type": "Product",
         "name": "Set 8502",
@@ -1938,7 +1691,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 62,
+      "position": 54,
       "item": {
         "@type": "Product",
         "name": "Set 30102 SK Exclusive",
@@ -1971,7 +1724,89 @@
     },
     {
       "@type": "ListItem",
-      "position": 63,
+      "position": 55,
+      "item": {
+        "@type": "Product",
+        "name": "Top 0193",
+        "sku": "TOP-0193-V1",
+        "category": "Top",
+        "brand": {
+          "@type": "Brand",
+          "name": "Paparazzi Fashion"
+        },
+        "image": [
+          "https://paparazzifashion.shop/assets/img/products/top-0193-v1-p1.png",
+          "https://paparazzifashion.shop/assets/img/products/top-0193-v1-p2.png"
+        ],
+        "url": "https://paparazzifashion.shop/product/top-0193-v1.html",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
+          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20Top%200193%20-%20wholesale%20order"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 56,
+      "item": {
+        "@type": "Product",
+        "name": "Top 0196",
+        "sku": "TOP-0196-V1",
+        "category": "Top",
+        "brand": {
+          "@type": "Brand",
+          "name": "Paparazzi Fashion"
+        },
+        "image": [
+          "https://paparazzifashion.shop/assets/img/products/top-0196-v1-p1.png",
+          "https://paparazzifashion.shop/assets/img/products/top-0196-v1-p2.png",
+          "https://paparazzifashion.shop/assets/img/products/top-0196-v1-p3.png"
+        ],
+        "url": "https://paparazzifashion.shop/product/top-0196-v1.html",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
+          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20Top%200196%20-%20wholesale%20order"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 57,
+      "item": {
+        "@type": "Product",
+        "name": "Top 0199",
+        "sku": "TOP-0199-V1",
+        "category": "Top",
+        "brand": {
+          "@type": "Brand",
+          "name": "Paparazzi Fashion"
+        },
+        "image": [
+          "https://paparazzifashion.shop/assets/img/products/top-0199-v1-p1.png",
+          "https://paparazzifashion.shop/assets/img/products/top-0199-v1-p2.png"
+        ],
+        "url": "https://paparazzifashion.shop/product/top-0199-v1.html",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
+          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20Top%200199%20-%20wholesale%20order"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 58,
       "item": {
         "@type": "Product",
         "name": "Top 0202",
@@ -1998,7 +1833,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 64,
+      "position": 59,
       "item": {
         "@type": "Product",
         "name": "Top 0227",
@@ -2024,7 +1859,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 65,
+      "position": 60,
       "item": {
         "@type": "Product",
         "name": "Top 0229",
@@ -2052,36 +1887,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 66,
-      "item": {
-        "@type": "Product",
-        "name": "Top 0230",
-        "sku": "TOP-0230-V1",
-        "category": "Top",
-        "brand": {
-          "@type": "Brand",
-          "name": "Paparazzi Fashion"
-        },
-        "image": [
-          "https://paparazzifashion.shop/assets/img/products/top-0230-v1-p1.jpg",
-          "https://paparazzifashion.shop/assets/img/products/top-0230-v1-p2.jpg",
-          "https://paparazzifashion.shop/assets/img/products/top-0230-v1-p3.jpg",
-          "https://paparazzifashion.shop/assets/img/products/top-0230-v1-p4.jpg"
-        ],
-        "url": "https://paparazzifashion.shop/product/top-0230-v1.html",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
-          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20Top%200230%20-%20wholesale%20order"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 67,
+      "position": 61,
       "item": {
         "@type": "Product",
         "name": "Top 0231",
@@ -2110,7 +1916,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 68,
+      "position": 62,
       "item": {
         "@type": "Product",
         "name": "T-shirt 0192",
@@ -2137,62 +1943,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 69,
-      "item": {
-        "@type": "Product",
-        "name": "T-shirt 0193",
-        "sku": "TSHIRT-0193-V1",
-        "category": "T-shirt",
-        "brand": {
-          "@type": "Brand",
-          "name": "Paparazzi Fashion"
-        },
-        "image": [
-          "https://paparazzifashion.shop/assets/img/products/tshirt-0193-v1-p1.png",
-          "https://paparazzifashion.shop/assets/img/products/tshirt-0193-v1-p2.png"
-        ],
-        "url": "https://paparazzifashion.shop/product/tshirt-0193-v1.html",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
-          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20T-shirt%200193%20-%20wholesale%20order"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 70,
-      "item": {
-        "@type": "Product",
-        "name": "T-shirt 0196",
-        "sku": "TSHIRT-0196-V1",
-        "category": "T-shirt",
-        "brand": {
-          "@type": "Brand",
-          "name": "Paparazzi Fashion"
-        },
-        "image": [
-          "https://paparazzifashion.shop/assets/img/products/tshirt-0196-v1-p1.png",
-          "https://paparazzifashion.shop/assets/img/products/tshirt-0196-v1-p2.png",
-          "https://paparazzifashion.shop/assets/img/products/tshirt-0196-v1-p3.png"
-        ],
-        "url": "https://paparazzifashion.shop/product/tshirt-0196-v1.html",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
-          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20T-shirt%200196%20-%20wholesale%20order"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 71,
+      "position": 63,
       "item": {
         "@type": "Product",
         "name": "T-shirt 0197",
@@ -2220,34 +1971,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 72,
-      "item": {
-        "@type": "Product",
-        "name": "T-shirt 0199",
-        "sku": "TSHIRT-0199-V1",
-        "category": "T-shirt",
-        "brand": {
-          "@type": "Brand",
-          "name": "Paparazzi Fashion"
-        },
-        "image": [
-          "https://paparazzifashion.shop/assets/img/products/tshirt-0199-v1-p1.png",
-          "https://paparazzifashion.shop/assets/img/products/tshirt-0199-v1-p2.png"
-        ],
-        "url": "https://paparazzifashion.shop/product/tshirt-0199-v1.html",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-          "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
-          "url": "https://wa.me/905393909958?text=Hello%2C%20I%20am%20interested%20in%20T-shirt%200199%20-%20wholesale%20order"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 73,
+      "position": 64,
       "item": {
         "@type": "Product",
         "name": "T-shirt 0200",
@@ -2274,7 +1998,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 74,
+      "position": 65,
       "item": {
         "@type": "Product",
         "name": "T-shirt 0203",
